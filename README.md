@@ -1,16 +1,16 @@
-## Hi there 👋
+## Patricio Putz
 
-<!--
-**patricioputz/patricioputz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering & Applied Mathematics @ Purdue University
 
-Here are some ideas to get you started:
+### Background
+Interested in building technical systems and trading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Python, C, Java, SQL, MATLAB
+
+### Projects
+- **Black–Scholes Option Pricer**  
+  Python-based application for pricing European options with sensitivity and payoff visualization.
+
+### Interests
+Poker, Crypto, Lifting
